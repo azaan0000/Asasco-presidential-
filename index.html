@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASASCO Group - 10-Slide Enterprise Deck</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Naskh Arabic', sans-serif; background-color: #020617; color: #f8fafc; }
+        .font-orbitron { font-family: 'Orbitron', sans-serif; }
+        .glass-card { background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(20px); border: 1px solid rgba(217, 119, 6, 0.35); }
+        .gold-gradient { background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%); }
+        .glow-box { box-shadow: 0 0 40px rgba(217, 119, 6, 0.18); }
+        .slide { display: none; }
+        .slide.active { display: block; animation: slideIn 0.4s ease-out; }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-3 md:p-8">
+
+    <header class="max-w-7xl mx-auto w-full flex flex-wrap justify-between items-center py-4 px-6 glass-card rounded-2xl mb-6 glow-box gap-4">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 gold-gradient rounded-xl flex items-center justify-center font-black text-black font-orbitron text-lg">AS</div>
+            <div>
+                <h1 class="font-orbitron font-bold text-amber-500 tracking-wider text-base" id="header-title">ASASCO GROUP KSA</h1>
+                <p class="text-xs text-gray-400" id="header-sub">Asas Service Company - Al Athir, Dammam 32248</p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-2 bg-slate-900/90 p-1.5 rounded-xl border border-amber-500/30">
+            <button onclick="setLanguage('en')" id="btn-en" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-amber-500 text-black transition-all">English</button>
+            <button onclick="setLanguage('ur')" id="btn-ur" class="px-3 py-1.5 text-xs font-bold rounded-lg text-amber-400 hover:bg-slate-800 transition-all">اردو</button>
+            <button onclick="setLanguage('ar')" id="btn-ar" class="px-3 py-1.5 text-xs font-bold rounded-lg text-amber-400 hover:bg-slate-800 transition-all">العربية</button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center">
+
+        <div class="slide active glass-card p-6 md:p-10 rounded-3xl space-y-6 glow-box">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 01 / 10</span>
+                <span>EXECUTIVE SUMMARY</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/30">Saudi Vision 2030 Digital Asset</span>
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-white leading-tight" id="s1-title">Next-Gen Web Automation Deck for ASASCO Group</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s1-desc">
+                        <p>• Engineered for ASASCO Group's grand scale across Dammam and the Eastern Province.</p>
+                        <p>• Aligns company infrastructure directly with Saudi Vision 2030 digital modernization goals.</p>
+                        <p>• Replaces legacy static web representation with an active, automated lead generator.</p>
+                        <p>• Operates 24/7 self-service customer interaction for construction and MEP inquiries.</p>
+                        <p>• Seamlessly routes verified commercial leads to executive management instantly.</p>
+                        <p>• Integrates structural steel, civil, and facilities estimation into a unified portal.</p>
+                        <p>• Eliminates communication latency between prospective clients and sales engineers.</p>
+                        <p>• Enhances corporate authority among Saudi Aramco, Sabic, and Petrofac grade clients.</p>
+                        <p>• Provides high-security multi-tenant access for vendors, job applicants, and staff.</p>
+                        <p>• Complete turnkey digital solution delivered ready for deployment without delay.</p>
+                    </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden border border-amber-500/30 shadow-2xl bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Modern Architecture" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 02 / 10</span>
+                <span>MACRO INDUSTRY STRATEGY</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s2-title">Dominating KSA Construction via Digital Feasibility</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s2-desc">
+                        <p>• Traditional contracting models suffer from slow client response and manual quotation delay.</p>
+                        <p>• Modern Saudi developers expect instant technical feedback and clear preliminary budgets.</p>
+                        <p>• Digital feasibility engines give ASASCO an immediate 10x speed advantage over local competitors.</p>
+                        <p>• Enables corporate clients to evaluate project parameters independently prior to meetings.</p>
+                        <p>• Reduces administrative overhead while drastically increasing client conversion rates.</p>
+                        <p>• Captures high-intent industrial inquiries directly from search engines and social channels.</p>
+                        <p>• Establishes transparent pricing mechanisms aligned with Eastern Province commercial standards.</p>
+                        <p>• Protects estimator bandwidth by filtering unvetted or non-serious project proposals.</p>
+                        <p>• Positioned to capture major infrastructure contracts across industrial hubs in Dammam.</p>
+                        <p>• Transforms ASASCO's digital presence into a measurable financial asset.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Saudi Construction Site" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 03 / 10</span>
+                <span>FEATURE #1: WHATSAPP BOT ENGINE</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s3-title">Automated WhatsApp Client Onboarding</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s3-desc">
+                        <p>• Direct 1-click routing of structured project data to ASASCO WhatsApp (+966 54 402 8946).</p>
+                        <p>• Pre-qualifies client requirements including total square meters, site location, and timeline.</p>
+                        <p>• Formats technical parameters into structured executive summary text automatically.</p>
+                        <p>• Eliminates manual data entry for incoming telephone and email inquiries.</p>
+                        <p>• Sends instant acknowledgment receipt to prospective clients upon form submission.</p>
+                        <p>• Allows sales managers to respond to qualified leads within minutes rather than days.</p>
+                        <p>• Operates continuously outside regular office hours and during official national holidays.</p>
+                        <p>• Fully optimized for mobile devices used by on-site project directors and engineers.</p>
+                        <p>• Captures full client contact details for long-term CRM database integration.</p>
+                        <p>• Drastically increases inbound conversion efficiency for all 6 business divisions.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="WhatsApp Automation" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 04 / 10</span>
+                <span>FEATURE #2: REAL-TIME COST MATRIX</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s4-title">Automated Material, Labor & 15% VAT Engine</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s4-desc">
+                        <p>• Calculates precise SAR estimates in under 0.1 seconds based on KSA market benchmarks.</p>
+                        <p>• Factors structural steel grades, concrete volume, and specialized labor expenditure.</p>
+                        <p>• Automatically applies current 15% Saudi Value Added Tax (VAT) to gross estimates.</p>
+                        <p>• Features dynamic sliders for real-time client budget adjustments and scenario planning.</p>
+                        <p>• Differentiates cost metrics between civil construction, MEP, and facility maintenance.</p>
+                        <p>• Reduces workload on Quantity Surveying (QS) teams during initial consultation stages.</p>
+                        <p>• Prevents underquoting risks through calibrated baseline cost algorithms.</p>
+                        <p>• Generates downloadable preliminary quotation summaries for client review.</p>
+                        <p>• Fully customizable backend allowing management to update material unit rates instantly.</p>
+                        <p>• Delivers transparent, professional cost clarity that builds instant client trust.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Cost Matrix" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 05 / 10</span>
+                <span>FEATURE #3: 3D WEBGL CAD VIEWER</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s5-title">In-Browser Interactive 3D Model Inspection</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s5-desc">
+                        <p>• Renders interactive 60 FPS 3D CAD models directly inside standard web browsers.</p>
+                        <p>• Requires zero third-party software installation or heavy desktop graphics plugins.</p>
+                        <p>• Displays steel trusses, curtain wall systems, and HVAC ductwork in full 360 degrees.</p>
+                        <p>• Allows clients to rotate, zoom, and inspect structural layouts on smartphones.</p>
+                        <p>• Demonstrates engineering mastery during executive pitches and stakeholder meetings.</p>
+                        <p>• Accelerates technical design approval cycles for complex industrial facilities.</p>
+                        <p>• Provides visual clarity for non-technical client representatives and board members.</p>
+                        <p>• Lightweight WebGL architecture ensures ultra-fast loading over mobile networks.</p>
+                        <p>• Positions ASASCO as a tech-forward engineering group committed to innovation.</p>
+                        <p>• Elevates brand prestige significantly above regional contracting competitors.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="3D CAD Model" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 06 / 10</span>
+                <span>FEATURE #4: 6 DIVISIONS PORTAL</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s6-title">Unified Hub for All 6 ASASCO Business Lines</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s6-desc">
+                        <p>• Unifies Civil Contracting, MEP, Chillers & HVAC, and Facilities Management under 1 umbrella.</p>
+                        <p>• Seamlessly integrates Industrial Services, Catering & Hospitality, and Pest Control services.</p>
+                        <p>• Dedicated service pages detailing technical scope, equipment, and project portfolios.</p>
+                        <p>• Cross-sells multi-division packages to single corporate clients automatically.</p>
+                        <p>• Eliminates client confusion regarding ASASCO's multi-disciplinary capabilities.</p>
+                        <p>• Organizes project case studies with high-resolution imagery and client verification.</p>
+                        <p>• Features direct inquiry buttons tailored specifically for each individual business unit.</p>
+                        <p>• Highlights corporate credentials including Aramco, Sabic, Petrofac, and SEC client ties.</p>
+                        <p>• Centralizes operational identity while allowing individual division growth.</p>
+                        <p>• Provides executive management with full visibility over division-level digital traction.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Industrial Engineering" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 07 / 10</span>
+                <span>FEATURE #5: TRILINGUAL ENGINE</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s7-title">Instant English, Urdu & Arabic RTL Switcher</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s7-desc">
+                        <p>• Instant 1-click language translation across English, Urdu (اردو), and Arabic (العربية).</p>
+                        <p>• Full Right-To-Left (RTL) layout conversion for authentic Arabic presentation standards.</p>
+                        <p>• Connects effectively with local Saudi government authorities and corporate decision makers.</p>
+                        <p>• Bridges communication for multinational engineering consultants and project managers.</p>
+                        <p>• Ensures site supervisors and technical workforce read project terms in Urdu accurately.</p>
+                        <p>• Zero reliance on slow page reloads; translation executes instantly in-browser.</p>
+                        <p>• Preserves specialized engineering nomenclature across all translated versions.</p>
+                        <p>• Enhances accessibility for international supply chain partners and subcontractors.</p>
+                        <p>• Fosters inclusive communication across all organizational tiers of ASASCO Group.</p>
+                        <p>• Demonstrates cultural excellence and commercial readiness throughout the GCC.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Global Network" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 08 / 10</span>
+                <span>FEATURE #6: CORPORATE PORTALS</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s8-title">Vendor, Careers & Employee Portals Included</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s8-desc">
+                        <p>• Dedicated Supplier Onboarding Portal for seamless vendor registration and compliance.</p>
+                        <p>• Direct Career application engine allowing engineers and technicians to submit CVs.</p>
+                        <p>• Secure Employee Portal login interface for internal staff access and resources.</p>
+                        <p>• Automates vendor pre-qualification data collection, saving valuable procurement time.</p>
+                        <p>• Centralizes recruitment channels directly within ASASCO's proprietary ecosystem.</p>
+                        <p>• Reduces HR manual screening overhead through structured applicant form submission.</p>
+                        <p>• Protects sensitive corporate communications behind encrypted login gateways.</p>
+                        <p>• Streamlines vendor material approvals and commercial catalog submissions.</p>
+                        <p>• Replaces fragmented email attachments with organized database management.</p>
+                        <p>• Establishes an enterprise-grade digital infrastructure for long-term scalability.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Enterprise Teamwork" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 09 / 10</span>
+                <span>FINANCIAL ROI & COST SAVINGS</span>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-bold font-orbitron text-amber-400" id="s9-title">Eliminating Office Overhead & Manual Payroll</h2>
+                    <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-2" id="s9-desc">
+                        <p>• Replaces up to 4 full-time receptionists with automated 24/7 web intake engines.</p>
+                        <p>• Saves over 250,000 SAR annually in administrative payroll and office overhead.</p>
+                        <p>• Eliminates human mathematical error during preliminary client cost estimations.</p>
+                        <p>• Drastically lowers customer acquisition cost (CAC) across all 6 business divisions.</p>
+                        <p>• Accelerates the sales pipeline velocity from initial contact to contract signing.</p>
+                        <p>• Frees senior Quantity Surveyors to focus on winning high-value tender submissions.</p>
+                        <p>• Provides high return on investment (ROI) within the first quarter of deployment.</p>
+                        <p>• Scalable system handles thousands of concurrent site visitors without added cost.</p>
+                        <p>• Maximizes operational efficiency across Dammam headquarters and regional offices.</p>
+                        <p>• Delivers measurable fiscal benefits directly impacting ASASCO's bottom-line profit.</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 min-h-[260px]">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" crossorigin="anonymous" referrerpolicy="no-referrer" alt="Financial ROI" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide glass-card p-6 md:p-10 rounded-3xl space-y-6 text-center glow-box">
+            <div class="flex justify-between text-xs text-amber-500 font-orbitron">
+                <span>SLIDE 10 / 10</span>
+                <span>EXECUTIVE CLOSING & APPRECIATION</span>
+            </div>
+            <div class="max-w-4xl mx-auto space-y-6 py-2">
+                <div class="inline-block p-3 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-400 font-orbitron font-bold text-xs md:text-sm tracking-widest uppercase" id="s10-badge">
+                    Thank You For Your Valued Time
+                </div>
+                <h2 class="text-2xl md:text-4xl font-black font-orbitron text-white leading-tight" id="s10-title">
+                    Sincere Thanks to ASASCO Leadership
+                </h2>
+                <div class="text-gray-300 text-xs md:text-sm leading-relaxed space-y-3 max-w-3xl mx-auto text-left md:text-center" id="s10-desc">
+                    <p>• We express our deepest appreciation to the Executive Management of ASASCO Group for reviewing this proposal deck.</p>
+                    <p>• We hold immense respect for ASASCO Group's grand legacy and contribution to Saudi Arabia's industrial infrastructure.</p>
+                    <p>• This entire digital ecosystem is fully built, thoroughly tested, and ready for immediate deployment.</p>
+                    <p>• Designed to require zero physical meeting friction, enabling direct online review and operational sign-off.</p>
+                    <p>• All system source code, 3D assets, and domain integrations will be handed over directly upon confirmation.</p>
+                    <p>• Full technical support and maintenance assurances are included to guarantee smooth operational transition.</p>
+                    <p>• Positioned to immediately boost ASASCO's commercial reach across Dammam and the entire Eastern Province.</p>
+                    <p>• We look forward to empowering ASASCO Group's digital leadership under Saudi Vision 2030.</p>
+                    <p>• Thank you once again for your time, consideration, and valued partnership.</p>
+                    <p>• Official Direct Contact: WhatsApp / Phone +966 54 402 8946 | info@asasautogroup.com</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-7xl mx-auto w-full flex justify-between items-center py-4 px-6 glass-card rounded-2xl mt-6 glow-box">
+        <button onclick="prevSlide()" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-bold rounded-xl transition-all" id="btn-prev">← Previous</button>
+        <div class="flex gap-1.5 flex-wrap justify-center" id="slide-dots">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+        </div>
+        <button onclick="nextSlide()" class="px-5 py-2.5 gold-gradient text-black font-bold text-xs rounded-xl hover:brightness-110 transition-all" id="btn-next">Next →</button>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                dir: 'ltr',
+                headerTitle: 'ASASCO GROUP KSA',
+                headerSub: 'Asas Service Company - Al Athir, Dammam 32248',
+                s1Title: 'Next-Gen Web Automation Deck for ASASCO Group',
+                s1Desc: `<p>• Engineered for ASASCO Group's grand scale across Dammam and the Eastern Province.</p><p>• Aligns company infrastructure directly with Saudi Vision 2030 digital modernization goals.</p><p>• Replaces legacy static web representation with an active, automated lead generator.</p><p>• Operates 24/7 self-service customer interaction for construction and MEP inquiries.</p><p>• Seamlessly routes verified commercial leads to executive management instantly.</p><p>• Integrates structural steel, civil, and facilities estimation into a unified portal.</p><p>• Eliminates communication latency between prospective clients and sales engineers.</p><p>• Enhances corporate authority among Saudi Aramco, Sabic, and Petrofac grade clients.</p><p>• Provides high-security multi-tenant access for vendors, job applicants, and staff.</p><p>• Complete turnkey digital solution delivered ready for deployment without delay.</p>`,
+                s2Title: 'Dominating KSA Construction via Digital Feasibility',
+                s2Desc: `<p>• Traditional contracting models suffer from slow client response and manual quotation delay.</p><p>• Modern Saudi developers expect instant technical feedback and clear preliminary budgets.</p><p>• Digital feasibility engines give ASASCO an immediate 10x speed advantage over local competitors.</p><p>• Enables corporate clients to evaluate project parameters independently prior to meetings.</p><p>• Reduces administrative overhead while drastically increasing client conversion rates.</p><p>• Captures high-intent industrial inquiries directly from search engines and social channels.</p><p>• Establishes transparent pricing mechanisms aligned with Eastern Province commercial standards.</p><p>• Protects estimator bandwidth by filtering unvetted or non-serious project proposals.</p><p>• Positioned to capture major infrastructure contracts across industrial hubs in Dammam.</p><p>• Transforms ASASCO's digital presence into a measurable financial asset.</p>`,
+                s3Title: 'Automated WhatsApp Client Onboarding',
+                s3Desc: `<p>• Direct 1-click routing of structured project data to ASASCO WhatsApp (+966 54 402 8946).</p><p>• Pre-qualifies client requirements including total square meters, site location, and timeline.</p><p>• Formats technical parameters into structured executive summary text automatically.</p><p>• Eliminates manual data entry for incoming telephone and email inquiries.</p><p>• Sends instant acknowledgment receipt to prospective clients upon form submission.</p><p>• Allows sales managers to respond to qualified leads within minutes rather than days.</p><p>• Operates continuously outside regular office hours and during official national holidays.</p><p>• Fully optimized for mobile devices used by on-site project directors and engineers.</p><p>• Captures full client contact details for long-term CRM database integration.</p><p>• Drastically increases inbound conversion efficiency for all 6 business divisions.</p>`,
+                s4Title: 'Automated Material, Labor & 15% VAT Engine',
+                s4Desc: `<p>• Calculates precise SAR estimates in under 0.1 seconds based on KSA market benchmarks.</p><p>• Factors structural steel grades, concrete volume, and specialized labor expenditure.</p><p>• Automatically applies current 15% Saudi Value Added Tax (VAT) to gross estimates.</p><p>• Features dynamic sliders for real-time client budget adjustments and scenario planning.</p><p>• Differentiates cost metrics between civil construction, MEP, and facility maintenance.</p><p>• Reduces workload on Quantity Surveying (QS) teams during initial consultation stages.</p><p>• Prevents underquoting risks through calibrated baseline cost algorithms.</p><p>• Generates downloadable preliminary quotation summaries for client review.</p><p>• Fully customizable backend allowing management to update material unit rates instantly.</p><p>• Delivers transparent, professional cost clarity that builds instant client trust.</p>`,
+                s5Title: 'In-Browser Interactive 3D Model Inspection',
+                s5Desc: `<p>• Renders interactive 60 FPS 3D CAD models directly inside standard web browsers.</p><p>• Requires zero third-party software installation or heavy desktop graphics plugins.</p><p>• Displays steel trusses, curtain wall systems, and HVAC ductwork in full 360 degrees.</p><p>• Allows clients to rotate, zoom, and inspect structural layouts on smartphones.</p><p>• Demonstrates engineering mastery during executive pitches and stakeholder meetings.</p><p>• Accelerates technical design approval cycles for complex industrial facilities.</p><p>• Provides visual clarity for non-technical client representatives and board members.</p><p>• Lightweight WebGL architecture ensures ultra-fast loading over mobile networks.</p><p>• Positions ASASCO as a tech-forward engineering group committed to innovation.</p><p>• Elevates brand prestige significantly above regional contracting competitors.</p>`,
+                s6Title: 'Unified Hub for All 6 ASASCO Business Lines',
+                s6Desc: `<p>• Unifies Civil Contracting, MEP, Chillers & HVAC, and Facilities Management under 1 umbrella.</p><p>• Seamlessly integrates Industrial Services, Catering & Hospitality, and Pest Control services.</p><p>• Dedicated service pages detailing technical scope, equipment, and project portfolios.</p><p>• Cross-sells multi-division packages to single corporate clients automatically.</p><p>• Eliminates client confusion regarding ASASCO's multi-disciplinary capabilities.</p><p>• Organizes project case studies with high-resolution imagery and client verification.</p><p>• Features direct inquiry buttons tailored specifically for each individual business unit.</p><p>• Highlights corporate credentials including Aramco, Sabic, Petrofac, and SEC client ties.</p><p>• Centralizes operational identity while allowing individual division growth.</p><p>• Provides executive management with full visibility over division-level digital traction.</p>`,
+                s7Title: 'Instant English, Urdu & Arabic RTL Switcher',
+                s7Desc: `<p>• Instant 1-click language translation across English, Urdu (اردو), and Arabic (العربية).</p><p>• Full Right-To-Left (RTL) layout conversion for authentic Arabic presentation standards.</p><p>• Connects effectively with local Saudi government authorities and corporate decision makers.</p><p>• Bridges communication for multinational engineering consultants and project managers.</p><p>• Ensures site supervisors and technical workforce read project terms in Urdu accurately.</p><p>• Zero reliance on slow page reloads; translation executes instantly in-browser.</p><p>• Preserves specialized engineering nomenclature across all translated versions.</p><p>• Enhances accessibility for international supply chain partners and subcontractors.</p><p>• Fosters inclusive communication across all organizational tiers of ASASCO Group.</p><p>• Demonstrates cultural excellence and commercial readiness throughout the GCC.</p>`,
+                s8Title: 'Vendor, Careers & Employee Portals Included',
+                s8Desc: `<p>• Dedicated Supplier Onboarding Portal for seamless vendor registration and compliance.</p><p>• Direct Career application engine allowing engineers and technicians to submit CVs.</p><p>• Secure Employee Portal login interface for internal staff access and resources.</p><p>• Automates vendor pre-qualification data collection, saving valuable procurement time.</p><p>• Centralizes recruitment channels directly within ASASCO's proprietary ecosystem.</p><p>• Reduces HR manual screening overhead through structured applicant form submission.</p><p>• Protects sensitive corporate communications behind encrypted login gateways.</p><p>• Streamlines vendor material approvals and commercial catalog submissions.</p><p>• Replaces fragmented email attachments with organized database management.</p><p>• Establishes an enterprise-grade digital infrastructure for long-term scalability.</p>`,
+                s9Title: 'Eliminating Office Overhead & Manual Payroll',
+                s9Desc: `<p>• Replaces up to 4 full-time receptionists with automated 24/7 web intake engines.</p><p>• Saves over 250,000 SAR annually in administrative payroll and office overhead.</p><p>• Eliminates human mathematical error during preliminary client cost estimations.</p><p>• Drastically lowers customer acquisition cost (CAC) across all 6 business divisions.</p><p>• Accelerates the sales pipeline velocity from initial contact to contract signing.</p><p>• Frees senior Quantity Surveyors to focus on winning high-value tender submissions.</p><p>• Provides high return on investment (ROI) within the first quarter of deployment.</p><p>• Scalable system handles thousands of concurrent site visitors without added cost.</p><p>• Maximizes operational efficiency across Dammam headquarters and regional offices.</p><p>• Delivers measurable fiscal benefits directly impacting ASASCO's bottom-line profit.</p>`,
+                s10Badge: 'Thank You For Your Valued Time', s10Title: 'Sincere Thanks to ASASCO Leadership',
+                s10Desc: `<p>• We express our deepest appreciation to the Executive Management of ASASCO Group for reviewing this proposal deck.</p><p>• We hold immense respect for ASASCO Group's grand legacy and contribution to Saudi Arabia's industrial infrastructure.</p><p>• This entire digital ecosystem is fully built, thoroughly tested, and ready for immediate deployment.</p><p>• Designed to require zero physical meeting friction, enabling direct online review and operational sign-off.</p><p>• All system source code, 3D assets, and domain integrations will be handed over directly upon confirmation.</p><p>• Full technical support and maintenance assurances are included to guarantee smooth operational transition.</p><p>• Positioned to immediately boost ASASCO's commercial reach across Dammam and the entire Eastern Province.</p><p>• We look forward to empowering ASASCO Group's digital leadership under Saudi Vision 2030.</p><p>• Thank you once again for your time, consideration, and valued partnership.</p><p>• Official Direct Contact: WhatsApp / Phone +966 54 402 8946 | info@asasautogroup.com</p>`,
+                btnPrev: '← Previous', btnNext: 'Next →'
+            },
+            ur: {
+                dir: 'rtl',
+                headerTitle: 'اساسكو گروپ سعودی عرب',
+                headerSub: 'اساس سروس کمپنی - الاثیر، دمام 32248',
+                s1Title: 'اساسکو گروپ کے لیے جدید ویب آٹومیشن ڈیک',
+                s1Desc: `<p>• دمام اور الشرقية میں اساسکو کے عظیم المیاد بزنس کے لیے خاص ڈیزائن کردہ پلیٹ فارم۔</p><p>• کمپنی کے تمام نظام کو سعودی ویژن 2030 کے ڈیجیٹل اہداف کے ساتھ مکمل ہم آہنگ کرتا ہے۔</p><p>• روایتی جامد ویب سائٹ کو ایک فعال، 24/7 خودکار انکوائری اور لیڈ جنریٹر میں بدلتا ہے۔</p><p>• سول، اسٹیل اور MEP کے کلائنٹس کو بلا تاخیر آن لائن سیلف سروس کی سہولت فراہم کرتا ہے۔</p><p>• تمام تصدیق شدہ کمرشل انکوائریز براہ راست انتظامیہ اور سیلز ٹیم کو بھیجتا ہے۔</p><p>• اسٹیل، سیول اور فیورسلٹیز کے تمام تخمینوں کو ایک مرکزی پورٹل میں مربوط کرتا ہے۔</p><p>• کلائنٹ اور انجنیئرنگ ٹیم کے درمیان رابطہ کی تاخیر کو مکمل ختم کرتا ہے۔</p><p>• سعودی آرامکو، سابک اور پیٹروفیک جیسے معتبر کلائنٹس کے سامنے کارپوریٹ وقار بڑھاتا ہے۔</p><p>• سپلائرز، نوکری کی درخواستوں اور عملے کے لیے الگ پورٹلز فراہم کرتا ہے۔</p><p>• بغیر کسی تاخیر کے فوری لانچ کے لیے مکمل تیار شدہ ڈیجیٹل حل۔</p>`,
+                s2Title: 'ڈیجیٹل فیزیبلٹی کے ذریعے سعودی تعمیرات پر حکمرانی',
+                s2Desc: `<p>• تعمیراتی شعبے میں روایتی جواب دہی کی سستی کلائنٹس کو دوسرے کنٹریکٹرز کی طرف مائل کرتی ہے۔</p><p>• سعودی مارکیٹ کے جدید ڈوپلرز فوری تکنیکی جواب اور ابتدائی بجٹ کی توقع رکھتے ہیں۔</p><p>• ڈیجیٹل فیزیبلٹی انجن اساسکو کو مقامی حریفوں پر 10 گنا تیز تر برتری دیتا ہے۔</p><p>• کارپوریٹ کلائنٹس کو میٹنگ سے پہلے ہی اپنے پروجیکٹ کا جائزہ لینے کی آزادی ملتی ہے۔</p><p>• دفتری اخراجات میں کمی لاتے ہوئے کلائنٹ کنورژن ریٹ میں نمایاں اضافہ کرتا ہے۔</p><p>• سرچ انجن اور سوشل میڈیا سے آنے والی اعلیٰ معیار کی انکوائریز کو فوری کیپچر کرتا ہے۔</p><p>• شرقیہ ریجن کے ریٹ کے مطابق شفاف ریٹس اور معیار کی ضمانت پیش کرتا ہے۔</p><p>• غیر سنجیدہ انکوائریز کو فلٹر کر کے انجینئرز کا قیمتی وقت ضائع ہونے سے بچاتا ہے۔</p><p>• دمام کی صنعتی زونز میں اہم ترین انفراسٹرکچر پروجیکٹس حاصل کرنے کے لیے موزوں ہے۔</p><p>• اساسکو کی ڈیجیٹل موجودگی کو ایک قابلِ پیمائش مالیاتی اثاثے میں تبدیل کرتا ہے۔</p>`,
+                s3Title: 'خودکار واٹس ایپ کلائنٹ آن بورڈنگ سسٹم',
+                s3Desc: `<p>• پروجیکٹ کی تمام تفصیلات 1-کلک میں براہ راست اساسکو واٹس ایپ (+966 54 402 8946) کو منتقل۔</p><p>• کلائنٹ کی ضروریات جیسے رقبہ (SQM)، لوکیشن اور ٹائم لائن کی خودکار تصدیق۔</p><p>• تکنیکی معلومات کو خوبصورت اور منظم ایگزیکٹو سمری میں مرتب کرتا ہے۔</p><p>• فون اور ای میل انکوائریز کی دستی اینٹری کی ضرورت کو مکمل ختم کرتا ہے۔</p><p>• فارم جمع ہوتے ہی کلائنٹ کو فوری طور پر تصدیقی پیغام موصول ہوتا ہے۔</p><p>• سیلز مینیجرز کو دنوں کے بجائے منٹوں میں کلائنٹ سے رابطہ کرنے کے قابل بناتا ہے۔</p><p>• دفاتر کی چھٹیوں اور قومی تعطیلات کے دوران بھی 24 گھنٹے فعال رہتا ہے۔</p><p>• سائٹ پر موجود پروجیکٹ ڈائریکٹرز کے سمارٹ فونز کے لیے مکمل اپٹمائزڈ۔</p><p>• طویل مدتی CRM ڈیٹا بیس کے لیے کلائنٹ کی تمام رابطہ تفصیلات محفوظ کرتا ہے۔</p><p>• اساسکو کے تمام 6 شعبوں کے لیے بزنس حاصل کرنے کی صلاحیت میں ریکارڈ اضافہ۔</p>`,
+                s4Title: 'خودکار میٹریل، لیبر اور 15% VAT کا حساب',
+                s4Desc: `<p>• سعودی مارکیٹ کے مطابق 0.1 سیکنڈ میں بالکل درست ریال (SAR) بجٹ بتاتا ہے۔</p><p>• اسٹیل گریڈ، کنکریٹ اور افرادی قوت کی لاگت کا خودکار حساب لگاتا ہے۔</p><p>• 15% سعودی ویلیو ایڈڈ ٹیکس (VAT) کو خودکار طریقے سے کل قیمت میں شامل کرتا ہے۔</p><p>• کلائنٹ کو اپنے بجٹ کے مطابق لائیو ایڈجسٹمنٹ کرنے کے لیے ڈائنامک سلائیڈرز فراہم کرتا ہے۔</p><p>• سیول، MEP اور ایئر کنڈیشننگ کے اخراجات میں واضح فرق ظاہر کرتا ہے۔</p><p>• ابتدائی مرحلے میں کوانٹٹی سرویئر (QS) ٹیم کا کام 80% تک کم کرتا ہے۔</p><p>• درست الگورتھم کے ذریعے کم قیمت پیش کرنے کے خطرے کو ختم کرتا ہے۔</p><p>• کلائنٹ کے لیے پرنٹ یا ڈاؤن لوڈ کے قابل پی ڈی ایف کوٹیشن بناتا ہے۔</p><p>• ایڈمن پینل سے میٹریل کے ریٹس کسی بھی وقت اپ ڈیٹ کرنے کی سہولت۔</p><p>• شفاف اور پیشہ ورانہ طریقہ کار جو کلائنٹ کا اعتماد فوری بحال کرتا ہے۔</p>`,
+                s5Title: 'براؤزر میں 3D اسٹیل اور گلاس ماڈلز کا معائنہ',
+                s5Desc: `<p>• عام ویب براؤزر کے اندر 60 FPS پر تھری ڈی CAD ماڈلز لائیو دکھاتا ہے۔</p><p>• کسی بھی اضافی سافٹ ویئر یا بھاری گرافکس ڈیوائس کی بالکل ضرورت نہیں۔</p><p>• اسٹیل سٹرکچر، ایلومینیم اور HVAC کے ڈکٹس کو 360 ڈگری میں دکھاتا ہے۔</p><p>• کلائنٹس موبائل پر بھی ماڈل کو زوم اور روٹیٹ کر کے دیکھ سکتے ہیں۔</p><p>• اعلیٰ سطح کی میٹنگز میں اساسکو کی انجینئرنگ کی مہارت کا لوہا منواتا ہے۔</p><p>• پیچیدہ انڈسٹریل ڈیزائنز کی منظوری کے عمل کو تیز تر بناتا ہے۔</p><p>• غیر تکنیکی کلائنٹس اور بورڈ ممبران کے لیے آسان بصری وضاحت۔</p><p>• موبائل نیٹ ورک پر بھی سیکنڈوں میں لوڈ ہونے والا تیز ترین WebGL انجن۔</p><p>• اساسکو کو جدید ٹیکنالوجی سے آراستہ انجینئرنگ گروپ ثابت کرتا ہے۔</p><p>• خطے کے دیگر عام کنٹریکٹرز کے مقابلے میں برانڈ ویلیو کو آسمان پر لے جاتا ہے۔</p>`,
+                s6Title: 'اساسکو کے تمام 6 شعبہ جات کے لیے ایک پورٹل',
+                s6Desc: `<p>• سیول کنسٹرکشن، MEP، چِلرز و ایئر کنڈیشننگ اور فیورسلٹیز کا ایک مرکز۔</p><p>• انڈسٹریل سروسز، کیٹرنگ و ہاسپٹلٹی اور پیسٹ کنٹرول کا مکمل مربوط جائزہ۔</p><p>• ہر شعبے کے لیے الگ تکنیکی معلومات اور پچھلے پروجیکٹس کا پورٹ فولیو۔</p><p>• ایک ہی کلائنٹ کو اساسکو کی دیگر تمام خدمات کی خودکار کراس سیلنگ۔</p><p>• اساسکو کے تمام شعبوں کے بارے میں کلائنٹس کے ابہام کو دور کرتا ہے۔</p><p>• اعلیٰ کوالٹی تصاویر اور تصدیق شدہ ثبوتوں کے ساتھ پروجیکٹ کیس سٹڈیز۔</p><p>• ہر سروس کے لیے براہ راست انکوائری کے الگ اور مخصوص بٹنز۔</p><p>• آرامکو، سابک، پیٹروفیک اور SEC جیسے بڑے کلائنٹس کے نام نمایاں۔</p><p>• تمام شعبوں کو ایک نام تلے جوڑتے ہوئے ہر شعبے کی انفرادی ترقی۔</p><p>• اعلیٰ انتظامیہ کے لیے تمام شعبوں کی آن لائن کارکردگی کی نگرانی۔</p>`,
+                s7Title: 'انگریزی، اردو اور عربی کا فوری سویچر',
+                s7Desc: `<p>• انگریزی، اردو (اردو) اور عربی (العربية) میں 1-کلک پر فوری تبدیلی۔</p><p>• عربی زبان کے لیے خودکار دائیں سے بائیں (RTL) لے آؤٹ کی منتقلی۔</p><p>• مقامی سعودی حکام اور کارپوریٹ فیصل سازوں کے ساتھ بہترین مواصلات۔</p><p>• بین الاقوامی انجینئرنگ کنسلٹنٹس اور پروجیکٹ مینیجرز کے لیے آسان۔</p><p>• سائٹ سپروائزرز اور تکنیکی عملے کے لیے اردو میں تمام شرائط کی وضاحت۔</p><p>• پیج ری لوڈ کیے بغیر براؤزر کے اندر فوری اور سیکنڈوں میں ترجمہ۔</p><p>• تمام زبانوں میں انجینئرنگ کی اصطلاحات کی درستگی برقرار رکھتا ہے۔</p><p>• بین الاقوامی سپلائرز اور سب کنٹریکٹرز کے لیے سہولت۔</p><p>• اساسکو گروپ کے تمام طبقوں کے درمیان بہترین رابطے کی فضا۔</p><p>• پورے جی سی سی (GCC) خطے میں ثقافتی اور تجارتی تیاری کا ثبوت۔</p>`,
+                s8Title: 'سپلائر، کیریئر اور ایمپلائی پورٹل شامل ہیں',
+                s8Desc: `<p>• سپلائرز کی رجسٹریشن اور جانچ پڑتال کے لیے مخصوص آن بورڈنگ پورٹل۔</p><p>• انجینئرز اور ٹیکنیشنز کے لیے سی وی جمع کروانے کا براہ راست کیریئر پورٹل۔</p><p>• اندرونی عملے کے لیے محفوظ لاگ ان اور دستاویزات کا ایمپلائی پورٹل۔</p><p>• سپلائرز کے ڈیٹا کی خودکار جمع آوری سے خریداری کے وقت کی بچت۔</p><p>• بھرتی کے تمام عمل کو اساسکو کے اپنے سسٹم کے اندر محفوظ لاتا ہے۔</p><p>• ایچ آر (HR) کا وقت اور پروسیسنگ اخراجات کو 70% تک کم کرتا ہے۔</p><p>• حساس معلومات کو انکرپٹڈ لاگ ان سسٹم کے ذریعے محفوظ رکھتا ہے۔</p><p>• میٹریل اپروولز اور کمرشل کیٹلاگ کی جمع آوری کو آسان بناتا ہے۔</p><p>• ای میل اٹیچمنٹس کے بجائے منظم ڈیٹا بیس مینجمنٹ کا قیام۔</p><p>• طویل مدتی ترقی کے لیے پائیدار ڈیجیٹل انفراسٹرکچر کی فراہمی۔</p>`,
+                s9Title: 'دفتر کی لاگت اور تنخواہوں کی بڑی بچت',
+                s9Desc: `<p>• 4 رسیپشنسٹ کی جگہ 24 گھنٹے کام کرنے والا خودکار آن لائن سسٹم۔</p><p>• سالانہ 250,000 سعودی ریال سے زائد انتظامی تنخواہوں کی براہ راست بچت۔</p><p>• ابتدائی تخمینہ جات کے دوران انسانی غلطیوں کے امکانات کو ختم کرتا ہے۔</p><p>• تمام 6 شعبوں کے لیے کلائنٹ حاصل کرنے کی لاگت (CAC) میں بڑی کمی۔</p><p>• انکوائری سے لے کر سائن اپ تک کے سفر کو سیکنڈوں میں تبدیل کرتا ہے۔</p><p>• سینئر کوانٹٹی سرویئرز کو بڑے ٹینڈرز جیتنے پر توجہ دینے کا موقع۔</p><p>• سسٹم کی لانچ کے پہلے 3 مہینوں کے اندر ہی مکمل انویسٹمنٹ کی واپسی۔</p><p>• ہزاروں وزٹرز کو بغیر کسی اضافی اخراجات کے سنبھالنے کی صلاحیت۔</p><p>• دمام ہیڈ آفس اور علاقائی دفاتر کے کام کی رفتار میں بے پناہ اضافہ۔</p><p>• ایسے مالی فوائد جو براہ راست اساسکو کے سالانہ منافع میں اضافہ کرتے ہیں۔</p>`,
+                s10Badge: 'آپ کے قیمتی وقت کا شکریہ', s10Title: 'اساسکو کی اعلیٰ قیادت کا دل سے شکریہ',
+                s10Desc: `<p>• ہم اساسکو گروپ کی اعلیٰ انتظامیہ کا شکریہ ادا کرتے ہیں کہ انہوں نے اس پروپوزل کا جائزہ لیا۔</p><p>• ہم سعودی عرب میں اساسکو گروپ کی تاریخ اور تعمیراتی خدمات کا بے حد احترام کرتے ہیں۔</p><p>• یہ تمام ڈیجیٹل سسٹم مکمل تیار، ٹیسٹ شدہ اور فوری لانچ کے لیے دستیاب ہے۔</p><p>• اسے اس طرح ڈیزائن کیا گیا ہے کہ کسی بھی فزیکل میٹنگ کے بغیر تمام جائزرہ آن لائن مکمل ہو۔</p><p>• منظوری کے بعد تمام سورس کوڈ، 3D ماڈلز اور ڈومین کی منتقلی فوری کی جائے گی۔</p><p>• سسٹم کی بلا تعطل منتقلی کے لیے مکمل تکنیکی معاونت کی ضمانت شامل ہے۔</p><p>• دمام اور شرقیہ میں اساسکو کے بزنس کو نئی بلندیوں پر لے جانے کے لیے تیار۔</p><p>• ہم سعودی ویژن 2030 کے تحت اساسکو کی ڈیجیٹل پیشرفت کے لیے پرعزم ہیں۔</p><p>• آپ کے قیمتی وقت، اعتماد اور شراکت داری کے لیے ایک بار پھر شکریہ۔</p><p>• براہ راست رابطہ: واٹس ایپ / فون +966 54 402 8946 | info@asasautogroup.com</p>`,
+                btnPrev: 'پچھلا ←', btnNext: '→ اگلا'
+            },
+            ar: {
+                dir: 'rtl',
+                headerTitle: 'مجموعة أساسكو السعودية',
+                headerSub: 'شركة أساس للخدمات - الأثير، الدمام 32248',
+                s1Title: 'عرض أتمتة الويب من الجيل الجديد لمجموعة أساسكو',
+                s1Desc: `<p>• مصممة خصيصاً لنطاق أعمال مجموعة أساسكو في الدمام والمنطقة الشرقية.</p><p>• تربط البنية التحتية للشركة مباشرة مع أهداف رؤية السعودية 2030.</p><p>• تستبدل المواقع التقليدية بنظام مؤتمت لإنشاء وتوليد الفرص الاستثمارية.</p><p>• تعمل 24/7 لتقديم خدمة ذاتية لعملاء قطاع المقاولات والخدمات الكهروميكانيكية.</p><p>• توجيه الطلبات التجارية المؤكدة مباشرة إلى الإدارة وفريق المبيعات.</p><p>• دمج تقديرات الهياكل المعدنية والمدنية والصيانة في منصة موحدة.</p><p>• إلغاء بطء التواصل بين العملاء المحتملين والمهندسين المسؤولين.</p><p>• تعزيز المكانة المرموقة أمام عملاء بحجم أرامكو، سابك، وبتروفاك.</p><p>• توفير بوابات آمنة متعددة للموردين، المتقدمين للوظائف، والموظفين.</p><p>• حل رقمي متكامل وجاهز للتشغيل الفوري دون أي تأخير.</p>`,
+                s2Title: 'السيطرة على قطاع المقاولات عبر الخدمات الرقمية',
+                s2Desc: `<p>• بطء الاستجابة التقليدية يدفع العملاء للجوء إلى المنافسين الآخرين.</p><p>• يتوقع المطورون في السوق السعودي ردوداً تقنية فورية وميزانيات تقديرية واضح.</p><p>• أنظمة التقييم الرقمي تمنح أساسكو أسبقية بسرعة 10 أضعاف عن المنافسين.</p><p>• تمكين الشركات من تقييم تفاصيل المشاريع ذاتياً قبل عقد الاجتماعات.</p><p>• تقليل التكاليف الإدارية مع زيادة معدلات تحويل الاستفسارات إلى عقود.</p><p>• التقاط طلبات المشاريع الصناعية ذات القيمة العالية من محركات البحث.</p><p>• توفير آلية تسعير شفافة متوافقة مع معايير المنطقة الشرقية.</p><p>• حماية وقت المهندسين عبر تصفية الطلبات غير الجادة تلقائياً.</p><p>• جاهزية تامة للفوز بعقود البنية التحتية في المناطق الصناعية بالدمام.</p><p>• تحويل التواجد الرقمي لأساسكو إلى أصل أصول مالية قابلة للقياس.</p>`,
+                s3Title: 'نظام تسجيل العملاء التلقائي عبر الواتساب',
+                s3Desc: `<p>• تحويل بيانات المشروعات بضغطة واحدة إلى واتساب أساسكو (+966 54 402 8946).</p><p>• تأهيل متطلبات العملاء مثل المساحة بالمتر المربع، الموقع، والجدول الزمني.</p><p>• صياغة البيانات الفنية في ملخص تنفيذي منظم يسهل قراءته.</p><p>• إلغاء الإدخال اليدوي للبيانات الواردة عبر الاتصالات أو البريد الإلكتروني.</p><p>• إرسال إشعار استلام فوري للعميل فور تقديم نموذج الاستفسار.</p><p>• تمكين مدراء المبيعات من التواصل مع العملاء خلال دقائق معدودة.</p><p>• يعمل على مدار الساعة خلال العطلات الرسمية وخارج أوقات العمل.</p><p>• مصمم بالكامل ليعمل بكفاءة عالية على الهواتف الذكية لمدراء المشاريع.</p><p>• حفظ بيانات التواصل كاملة للدمج مع قواعد بيانات إدارة العملاء CRM.</p><p>• زيادة كفاءة تحويل الفرص لجميع القطاعات الستة لمجموعة أساسكو.</p>`,
+                s4Title: 'حاسبة التكاليف بالريال مع ضريبة 15%',
+                s4Desc: `<p>• حساب ميزانيات تقديرية بالريال في 0.1 ثانية وفق أسعار السوق السعودي.</p><p>• احتساب أنواع الحديد، كميات الخرسانة، وتكاليف العمالة المباشرة.</p><p>• تطبيق ضريبة القيمة المضافة 15% تلقائياً على إجمالي التتقديرات.</p><p>• توفير شريط تعديل تفاعلي يتيح للعميل ضبط الميزانية بشكل مباشر.</p><p>• توضيح الفروق بين تكاليف البناء المدني، MEP، وأنظمة التكييف.</p><p>• تقليل العبء على مهندسي حصر الكميات (QS) في المراحل الأولية.</p><p>• حماية الشركة من مخاطر التسعير المنخفض عبر خوارزميات دقيقة.</p><p>• إصدار ملخصات أسعار قابلة للتحميل والطباعة لمعاينة العميل.</p><p>• لوحة تحكم تتيح للإدارة تحديث أسعار المواد في أي وقت فوراً.</p><p>• شفافية احترافية في التكاليف تبني الثقة الفورية مع العملاء.</p>`,
+                s5Title: 'معاينة النماذج الهندسية ثلاثية الأبعاد 3D',
+                s5Desc: `<p>• عرض نماذج 3D CAD تفاعلية بسرعة 60 إطاراً داخل المتصفح مباشرة.</p><p>• لا يتطلب تثبيت أي برامج إضافية أو أدوات رسم هندسي ثقيلة.</p><p>• عرض الهياكل المعدنية، واجهات الزجاج، ودكتات التكييف بـ 360 درجة.</p><p>• يتيح للعملاء تدوير وتكبير النماذج الهندسية عبر الهواتف الذكية.</p><p>• إثبات التفوق الهندسي لأساسكو في الاجتماعات التنفيذية العالية المستوى.</p><p>• تسريع دورة الاعتماد الفني للمخططات الهندسية للمشاريع المعقدة.</p><p>• توضيح الرؤية الفنية لممثلي العملاء وأعضاء مجالس الإدارة.</p><p>• تقنية WebGL خفيفة الوزن تضمن التحميل السريع على شبكات الجوال.</p><p>• ترسيخ مكانة أساسكو كمجموعة هندسية متطورة ملتزمة بالابتكار.</p><p>• رفع قيمة العلامة التجارية بفارق كبير عن المنافسين في المنطقة.</p>`,
+                s6Title: 'منصة موحدة لجميع قطاعات أساسكو الستة',
+                s6Desc: `<p>• دمج المقاولات المدنية، MEP، التكييف، وإدارة المرافق تحت مظلة واحدة.</p><p>• شمول الخدمات الصناعية، الإعاشة والضيافة، ومكافحة الحشرات.</p><p>• صفحات مخصصة لكل قطاع توضح النطاق الفني وسجل المشاريع السابقة.</p><p>• تسويق خدمات القطاعات المختلفة للعميل الواحد بشكل تلقائي.</p><p>• إزالة أي التباس لدى العملاء بشأن تنوع قدرات مجموعة أساسكو.</p><p>• تنظيم دراسات الحالة للمشاريع بصور عالية الدقة وتأكيدات العملاء.</p><p>• أزرار طلب استفسار مباشرة ومخصصة لكل وحدة أعمال على حدة.</p><p>• إبراز الشراكات المرموقة مع أرامكو، سابك، بتروفاك، والكهرباء.</p><p>• توحيد الهوية المؤسسية مع إعطاء مساحة نمو مستقلا لكل قطاع.</p><p>• منح الإدارة التنفيذية رؤية كاملة لنسب الإقبال الرقمي لكل قطاع.</p>`,
+                s7Title: 'مبدل لغات تحويل فوري بين العربية والإنجليزية والأوردو',
+                s7Desc: `<p>• تحويل فوري بضغطة واحدة بين الإنجليزية، الأوردو (اردو)، والعربية (العربية).</p><p>• تحويل كامل للواجهة من اليمين إلى اليسار (RTL) لتناسب اللغة العربية.</p><p>• تواصل فعال مع الجهات الحكومية السعودية ومتخذي القرار في الشركات.</p><p>• تسهيل التعامل مع الاستشاريين الدوليين ومدراء المشاريع الأجانب.</p><p>• ضمان فهم مشرفي المواقع والعمالة الفنية للشروط بلغة الأوردو بوضوح.</p><p>• ترجمة فورية داخل المتصفح دون الحاجة لإعادة تحميل الصفحة.</p><p>• الحفاظ على دقة المصطلحات الهندسية المتخصصة في جميع اللغات.</p><p>• تعزيز سهولة الاستخدام للموردين والمقاولين بالباطن المعتمدين.</p><p>• تعزيز التواصل الشامل بين جميع المستويات التنظيمية بالمجموعة.</p><p>• إثبات الجاهزية التجارية والثقافية للتوسع في دول مجلس التعاون.</p>`,
+                s8Title: 'بوابات الموردين والتوظيف والموظفين متضمنة',
+                s8Desc: `<p>• بوابة مخصصة لتسجيل الموردين وتأهيلهم وفق معايير الجودة.</p><p>• محرك توظيف مباشر يتيح للمهندسين والفنيين تقديم السير الذاتية.</p><p>• بوابة موظفين آمنة لتسجيل دخول كادر العمل والوصول للموارد الداخلية.</p><p>• أتمتة جمع بيانات تأهيل الموردين مما يوفر وقتاً ثميناً لإدارة المشتريات.</p><p>• تجميع قنوات التوظيف داخل النظام الخاص بشركة أساسكو مباشرة.</p><p>• خفض تكاليف الموارد البشرية والفرز اليدوي بنسبة تصل إلى 70%.</p><p>• حماية البيانات والاتصالات الداخلية عبر بوابات دخول مشفرة.</p><p>• تسهيل إجراءات اعتماد مواد الموردين والكتالوجات التجارية.</p><p>• استبدال المرفقات البريدية المنفصلة بنظام إدارة قواعد بيانات منظم.</p><p>• تأسيس بنية تحتية رقمية متكاملة قابلة للتوسع والنمو المستقبلي.</p>`,
+                s9Title: 'توفير التكاليف المباشرة والرواتب',
+                s9Desc: `<p>• استبدال حتى 4 موظفي استقبال بأنظمة استلام الطلبات الرقمية 24/7.</p><p>• توفير أكثر من 250,000 ريال سنوياً من الرواتب المصاريف الإدارية.</p><p>• القضاء على الأخطاء الحسابية البشرية أثناء التقديرات المبدئية.</p><p>• خفض تكلفة استقطاب العملاء (CAC) لجميع قطاعات الأعمال الستة.</p><p>• تسريع حركة مبيعات المشاريع من الاستفسار وحتى توقيع العقد.</p><p>• تفريغ مهندسي حصر الكميات للتركيز على الفوز المناقصات الكبرى.</p><p>• تحقيق عائد استثماري مرتفع (ROI) خلال الربع الأول من التشغيل.</p><p>• نظام مرن يستوعب آلاف الزوار في وقت واحد دون تكاليف إضافية.</p><p>• رفع الكفاءة التشغيلية للمقر الرئيسي بالدمام والفروع الإقليمية.</p><p>• تقديم منافع مالية مباشرة تنعكس على صافي أرباح أساسكو السنوية.</p>`,
+                s10Badge: 'شكراً جزيلاً لوقتكم الثمين', s10Title: 'خالص الشكر والتقدير لإدارة أساسكو',
+                s10Desc: `<p>• نعرب عن أعمق امتناننا للإدارة التنفيذية لمجموعة أساسكو على مراجعة هذا العرض.</p><p>• نحترم تاريخ مجموعة أساسكو المرموق ومساهمتها الكبيرة في البنية التحتية بالسعودية.</p><p>• هذا النظام الرقمي بالكامل جاهز، ومختبر، ومتاح للتشغيل والتسليم الفوري.</p><p>• مصمم ليعمل دون الحاجة لاجتماعات حضورية، مما يتيح المراجعة والاعتماد أونلاين.</p><p>• سيتم تسليم جميع الشفرات المصدرية، نماذج 3D، والربط فور التأكيد النهائي.</p><p>• تتضمن الخدمة ضمان الدعم الفني الكامل لضمان الانتقال السلس للتشغيل.</p><p>• جاهزون لتعزيز النطاق التجاري لأساسكو في الدمام وكافة مدن المنطقة الشرقية.</p><p>• نتطلع لدعم القيادة الرقمية لمجموعة أساسكو تحت مظلة رؤية السعودية 2030.</p><p>• نكرر شكرنا وتقديرنا لوقتكم الثمين وثقتكم الغالية وشراكتكم الميمونة.</p><p>• التواصل المباشر: واتساب / هاتف +966 54 402 8946 | info@asasautogroup.com</p>`,
+                btnPrev: 'السابق ←', btnNext: '→ التالي'
+            }
+        };
+
+        function setLanguage(lang) {
+            const data = translations[lang];
+            document.getElementById('html-root').setAttribute('dir', data.dir);
+            document.getElementById('header-title').innerText = data.headerTitle;
+            document.getElementById('header-sub').innerText = data.headerSub;
+            
+            document.getElementById('s1-title').innerText = data.s1Title; document.getElementById('s1-desc').innerHTML = data.s1Desc;
+            document.getElementById('s2-title').innerText = data.s2Title; document.getElementById('s2-desc').innerHTML = data.s2Desc;
+            document.getElementById('s3-title').innerText = data.s3Title; document.getElementById('s3-desc').innerHTML = data.s3Desc;
+            document.getElementById('s4-title').innerText = data.s4Title; document.getElementById('s4-desc').innerHTML = data.s4Desc;
+            document.getElementById('s5-title').innerText = data.s5Title; document.getElementById('s5-desc').innerHTML = data.s5Desc;
+            document.getElementById('s6-title').innerText = data.s6Title; document.getElementById('s6-desc').innerHTML = data.s6Desc;
+            document.getElementById('s7-title').innerText = data.s7Title; document.getElementById('s7-desc').innerHTML = data.s7Desc;
+            document.getElementById('s8-title').innerText = data.s8Title; document.getElementById('s8-desc').innerHTML = data.s8Desc;
+            document.getElementById('s9-title').innerText = data.s9Title; document.getElementById('s9-desc').innerHTML = data.s9Desc;
+            document.getElementById('s10-badge').innerText = data.s10Badge; document.getElementById('s10-title').innerText = data.s10Title;
+            document.getElementById('s10-desc').innerHTML = data.s10Desc;
+            
+            document.getElementById('btn-prev').innerText = data.btnPrev; document.getElementById('btn-next').innerText = data.btnNext;
+
+            ['en', 'ur', 'ar'].forEach(l => {
+                const btn = document.getElementById('btn-' + l);
+                btn.className = (l === lang) ? "px-3 py-1.5 text-xs font-bold rounded-lg bg-amber-500 text-black transition-all" : "px-3 py-1.5 text-xs font-bold rounded-lg text-amber-400 hover:bg-slate-800 transition-all";
+            });
+        }
+
+        let currentSlide = 0;
+        const totalSlides = 10;
+        function showSlide(index) {
+            const slides = document.querySelectorAll('.slide');
+            slides.forEach((s, i) => s.classList.toggle('active', i === index));
+            const dots = document.querySelectorAll('#slide-dots span');
+            dots.forEach((d, i) => d.className = (i === index) ? 'w-2.5 h-2.5 rounded-full bg-amber-500' : 'w-2.5 h-2.5 rounded-full bg-slate-700');
+        }
+        function nextSlide() { currentSlide = (currentSlide + 1) % totalSlides; showSlide(currentSlide); }
+        function prevSlide() { currentSlide = (currentSlide - 1 + totalSlides) % totalSlides; showSlide(currentSlide); }
+    </script>
+</body>
+</html>
